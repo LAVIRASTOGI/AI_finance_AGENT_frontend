@@ -2,7 +2,6 @@ import { expenseCategories, frequencies, goalStatuses, incomeCategories, investm
 import type { Editor } from '../../types/editor';
 import type { Goal, Holding, Period } from '../../types/finance';
 import { dateInput, defaultDateForPeriod, formatMonth } from '../../utils/date';
-
 type Option = { label: string; value: string };
 type FormField = { key: string; label: string; initial?: string; options?: string[] | Option[]; kind?: 'decimal' | 'date' | 'text' | 'notes'; required?: boolean; zero?: boolean; clear?: boolean };
 type FormSpec = { title: string; fields: FormField[]; detail?: string; blocked?: string };
