@@ -13,6 +13,7 @@ type Screen = 'opening' | 'auth' | 'preview' | 'account';
 
 /** Config default, unless the phone saved a still-valid custom address. */
 function resolveServer(saved: string | null) {
+  console.log('resolveServer', saved, configuredUrl);
   const configured = normalizeUrl(configuredUrl);
   if (!saved || isStaleSavedUrl(saved, configured)) return configured;
   return normalizeUrl(saved);

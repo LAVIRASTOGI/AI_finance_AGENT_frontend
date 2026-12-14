@@ -33,6 +33,7 @@ export function isStaleSavedUrl(saved: string, configured: string) {
 }
 
 export function normalizeUrl(value: string) {
+  console.log('normalizeUrl', value);
   let url: URL;
   try { url = new URL(value.trim()); }
   catch { throw new Error('Enter a valid API address, such as http://192.168.1.10:5000/api.'); }
